@@ -1,0 +1,5 @@
+# dsh-skin-family bundle patch: inserts the plugin row into the web profile.
+# Install: dsh plugin --profile web add <path-or-git-url>
+- insert:
+    - id: dsh-skin-family
+      name: dsh-skin-family

@@ -1,0 +1,35 @@
+# dsh-skin-family — DSH 皮肤市场收录条目模板
+# 提交前把 <owner>/<40位sha> 占位替换为实际 GitHub 仓库与发布 commit(见 registry/skin.schema.json)
+id: dsh-skin-family
+name:
+  zh: DSH 皮肤全家桶
+  en: DSH Skin Family
+author: <owner>
+description: 8 个皮肤家族 × 15 套明暗主题 + 设置页皮肤中心;官方 --dsw-* token 机制,一键切换、零源码改动。A family of 8 skins × 15 light/dark themes with a built-in skin-center switcher.
+repo: https://github.com/<owner>/dsh-skin-family
+package: dsh-skin-family
+rowId: skin-family
+category: theme
+tags:
+  - token-theme
+  - light-dark
+  - multi-skin
+modes:
+  - light
+  - dark
+install:
+  target: github:<owner>/dsh-skin-family#<40位commitSHA>
+  version: 0.1.0
+  commit: <40位commitSHA>
+compatibility:
+  dsh: 0.1.0-rc.6
+  platform:
+    - web
+screenshots:
+  - https://raw.githubusercontent.com/<owner>/dsh-skin-family/<40位commitSHA>/docs/glass-dark.png
+  - https://raw.githubusercontent.com/<owner>/dsh-skin-family/<40位commitSHA>/docs/claude-dark.png
+  - https://raw.githubusercontent.com/<owner>/dsh-skin-family/<40位commitSHA>/docs/matrix-dark.png
+  - https://raw.githubusercontent.com/<owner>/dsh-skin-family/<40位commitSHA>/docs/sakura-light.png
+license:
+  code: MIT
+  commercialUse: true
