@@ -12,6 +12,7 @@ A family of skins for DeepSeek Harness Web — 8 families × 15 light/dark theme
 - **设置 → 皮肤中心**:色卡预览 + 浅色/深色一键切换 + 恢复系统默认,切换即时生效
 - **官方机制**:`theme.register()` 注册主题,覆盖 `--dsw-static-*` 色阶与关键别名 token,随 `theme/change` 自动折叠明暗色板
 - **细节打磨**:字体(Claude 衬线 / Matrix 等宽)走 `--dsw-font-family` token 体系;Matrix 带 shiki 代码高亮绿配色;思考行渐变由气泡色自动派生
+- **无障碍**:全部 15 套主题经 WCAG AA 审计(正文/次要文字 ≥4.5:1,按钮填充与文字自适应对比 ≥4.5:1,品牌色 chrome ≥3:1)
 - **无侵入**:不读不改会话/请求/工作区数据,卸载后界面完整恢复默认
 
 ## 🎨 皮肤一览
